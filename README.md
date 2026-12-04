@@ -1,9 +1,5 @@
 # Hashith Alakunta
 
-<p align="center">
-  <img width="300" alt="Black hole artwork" src="assets/blackhole.jpg" />
-</p>
-
 <p align="center"><sub><em>
 Final-year CS at SRM University AP.<br />
 I work on the layer between a trained model and the GPU that has to serve it.<br />

@@ -58,7 +58,7 @@ practice<br>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hashithhh/human-activity-recognition"><b>human-activity-recognition</b></a><br />
-      <sub>Reproduction of a spatio-temporal attention ConvBiLSTM on UCF11 · 18 pytest cases · 7 inconsistencies documented in the source paper</sub><br />
+      <sub>TensorFlow reproduction of a spatio-temporal attention ConvBiLSTM on UCF11 · 18 pytest cases · 3 places where the source paper contradicts itself, documented</sub><br />
       <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=paper%20reproduction&labelColor=f59e0b&color=111827" alt="focus paper reproduction" />
     </td>
   </tr>

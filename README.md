@@ -1,7 +1,7 @@
 # Hashith Alakunta
 
 <p align="center">
-  <img width="260" alt="Hashith Alakunta" src="assets/profile.jpg" />
+  <img width="300" alt="Black hole artwork" src="assets/blackhole.jpg" />
 </p>
 
 <p align="center"><sub><em>

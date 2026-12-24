@@ -57,7 +57,7 @@ I designed and built these end to end. The names open the code.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hashithhh/loadstone"><b>lodestone</b></a> · store<br />
+      <a href="https://github.com/hashithhh/lodestone"><b>lodestone</b></a> · store<br />
       <sub>A vector database in C++20 that keeps its data when the power goes out: write-ahead log, crash recovery, HNSW search</sub><br />
       <b>0 confirmed writes lost</b> in 200 crash trials · <a href="https://hashithhh.github.io/projects/lodestone">how it works</a>
     </td>

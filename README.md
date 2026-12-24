@@ -7,61 +7,71 @@ I would rather measure why a model is slow than wrap another API around it.<br /
 One project at a time, shipped, with the numbers written down.
 </em></sub></p>
 
-**[linkedin.com/in/hashithhh →](https://www.linkedin.com/in/hashithhh)**
+**[See my portfolio: hashithhh.github.io →](https://hashithhh.github.io)**
 
 ---
 
 ## Now
 
-building<br>
-﹂**Ledger**: a self-maintaining evaluation engine<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂OpenTelemetry traces → scored → human-approved regression cases → CI gate<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂Postgres, async scoring queue, REST API, React review dashboard
+open to<br>
+﹂**inference / ML systems and applied AI roles** · class of 2027 · [résumé](https://hashithhh.github.io/resume) · message me on [LinkedIn](https://www.linkedin.com/in/hashithhh)
 
 research<br>
 ﹂**Best Paper, AIRIM 2026**: *Right Prediction, Wrong Reasons*<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂do tabular foundation models explain small medical datasets more truthfully?<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂SHAP, LIME and Shapley interactions across LR, SVM-RBF, XGBoost and TabPFN v2 on NHANES, checked against a cardiovascular risk formula<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂a model can predict well for the wrong reasons. Do its explanations tell the truth?<br>
 ﹂**UROP @ SRM AP**: a hybrid statistical–ML framework for sleep health and cognitive performance
 
 practice<br>
-﹂360 LeetCode problems · 100 Days badge 2026 · [leetcode.com/u/hashithhh](https://leetcode.com/u/hashithhh/)
-
-**Open to**: inference / ML systems and applied AI roles · class of 2027 · message me on [LinkedIn](https://www.linkedin.com/in/hashithhh)
+﹂370+ LeetCode problems · 100 Days badge 2026 · [leetcode.com/u/hashithhh](https://leetcode.com/u/hashithhh/)
 
 ---
 
 ## Projects
 
+I built each of these alone. The names open the code.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hashithhh/crucible"><b>crucible</b></a><br />
-      <sub>26M-parameter language model trained from scratch: BPE tokenizer, RoPE + RMSNorm transformer, MoE and hybrid-attention ablations, scaling ladder vs Chinchilla · 255 tests</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=pretraining%20%7C%20scaling%20laws&labelColor=8b5cf6&color=111827" alt="focus pretraining scaling laws" />
+      <a href="https://github.com/hashithhh/bellows"><b>bellows</b></a> · serve<br />
+      <sub>A server that lets one small GPU answer many people at once: paged KV cache, continuous batching, prefix caching</sub><br />
+      <b>3.0× more text per second</b> with 16 people asking · <a href="https://hashithhh.github.io/projects/bellows">see it run</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nexus-research.me"><b>nexus</b></a><br />
-      <sub>Multi-agent RAG that attributes each claim to the passage that caused it, by leave-one-out ablation · live at <a href="https://nexus-research.me">nexus-research.me</a></sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=rag%20%7C%20attribution&labelColor=0ea5e9&color=111827" alt="focus rag attribution" />
+      <a href="https://github.com/hashithhh/crucible"><b>crucible</b></a> · train<br />
+      <sub>A language model trained from random weights, with its own tokenizer, transformer, ablations and scaling study</sub><br />
+      <b>26.2M parameters</b> in 2.7 hours on a 6 GB laptop GPU · <a href="https://hashithhh.github.io/crucible/">try the tokenizer</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>ledger</b> <sub>(in progress)</sub><br />
-      <sub>Evaluation engine: production traces become human-approved regression cases that gate CI · repo goes public when the first phase ships</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=evals%20%7C%20backend&labelColor=22c55e&color=111827" alt="focus evals backend" />
+      <a href="https://github.com/hashithhh/Temper"><b>temper</b></a> · improve<br />
+      <sub>Can a coding model learn from its failed answers? GRPO against rejection-sampling SFT on equal token budgets, three seeds</sub><br />
+      <b>+1.69 points</b> on 200 held-out problems, 95% CI 0.77 to 2.67 · <a href="https://hashithhh.github.io/projects/temper">results</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hashithhh/human-activity-recognition"><b>human-activity-recognition</b></a><br />
-      <sub>TensorFlow reproduction of a spatio-temporal attention ConvBiLSTM on UCF11 · 18 pytest cases · 3 places where the source paper contradicts itself, documented</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=paper%20reproduction&labelColor=f59e0b&color=111827" alt="focus paper reproduction" />
+      <a href="https://github.com/hashithhh/ledger"><b>ledger</b></a> · test<br />
+      <sub>Turns an AI agent's failures into tests a person approves, then blocks any change that brings one back</sub><br />
+      <b>2.7 → 279 jobs a second</b> with a million finished jobs stored · <a href="https://hashithhh.github.io/ledger/">live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hashithhh/loadstone"><b>lodestone</b></a> · store<br />
+      <sub>A vector database in C++20 that keeps its data when the power goes out: write-ahead log, crash recovery, HNSW search</sub><br />
+      <b>0 confirmed writes lost</b> in 200 crash trials · <a href="https://hashithhh.github.io/projects/lodestone">how it works</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hashithhh/nexus"><b>nexus</b></a> · answer<br />
+      <sub>Ask your documents a question, then see which sentences of the answer they really support</sub><br />
+      <b>37 of 40 false claims caught</b>, up from 9 · <a href="https://hashithhh.github.io/projects/nexus">how it works</a>
     </td>
   </tr>
 </table>
 
 <sub>
-Papers: <i>Right Prediction, Wrong Reasons</i> (AIRIM 2026, Best Paper) · interpretable wine-quality prediction with VAE compression and SHAP (IEEE ETAACT 2026)
+They work together: Bellows runs the model Crucible trained, and Ledger recorded and scored 209 scripted questions to Nexus.<br />
+Also: <a href="https://github.com/hashithhh/human-activity-recognition">human-activity-recognition</a>, a video model rebuilt from its paper · <a href="https://hashithhh.github.io/projects">all nine projects</a>
 </sub>
 
 ---
@@ -70,9 +80,10 @@ Papers: <i>Right Prediction, Wrong Reasons</i> (AIRIM 2026, Best Paper) · inter
 
 | Highlight | Detail |
 |---|---|
-| **Best Paper, AIRIM 2026** | First author. Tests whether explanations from four model families match a known clinical risk formula on NHANES |
-| **IEEE ETAACT 2026** | Interpretable wine-quality prediction: VAE compression, stacking ensemble, SHAP attribution |
-| **Pre-registered scaling study** | [Crucible](https://github.com/hashithhh/crucible) predicted a loss–size exponent of 0.28–0.34 before training; the four-point ladder measured 0.74, and the write-up reports the miss |
+| **Best Paper, AIRIM 2026** | First author, *Right Prediction, Wrong Reasons*. Checks the explanations of four model families against a known cardiovascular risk formula |
+| **IEEE ETAACT 2026** | Co-author, [Interpretable Wine Quality Prediction Using Autoencoder-Based Feature Compression and Stacking Ensemble Learning](https://doi.org/10.1109/ETAACT69135.2026.11541869). Published in IEEE Xplore |
+| **IEEE ICEC 2026** | Co-author, *PostPilot: A Full-Stack AI Framework for Automated Marketing Strategy Generation and Visual Content Creation*. Accepted and presented |
+| **A prediction I got wrong** | I wrote down how [Crucible](https://github.com/hashithhh/crucible) would improve with size before training it. The result didn't match, and the write-up says so |
 | **AI Intern, Infosys Springboard** | DeepVision: real-time crowd monitoring in PyTorch and OpenCV (Feb–Apr 2026) |
 | **Full-Stack Intern, Trinwo Solutions** | Resume-to-portfolio app on Node/Express and React (May–Jul 2025) |
 
@@ -85,8 +96,8 @@ Papers: <i>Right Prediction, Wrong Reasons</i> (AIRIM 2026, Best Paper) · inter
 ---
 
 <p align="center">
+  <a href="https://hashithhh.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/hashithhh">LinkedIn</a> ·
   <a href="https://leetcode.com/u/hashithhh/">LeetCode</a> ·
-  <a href="https://nexus-research.me">Nexus</a> ·
   <a href="mailto:hashith_alakunta@srmap.edu.in">Email</a>
 </p>

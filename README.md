@@ -17,7 +17,7 @@ open to<br>
 ﹂**inference / ML systems and applied AI roles** · class of 2027 · [résumé](https://hashithhh.github.io/resume) · message me on [LinkedIn](https://www.linkedin.com/in/hashithhh)
 
 research<br>
-﹂**Best Paper, AIRIM 2026**: *Right Prediction, Wrong Reasons*<br>
+﹂***Right Prediction, Wrong Reasons***<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂a model can predict well for the wrong reasons. Do its explanations tell the truth?<br>
 ﹂**UROP @ SRM AP**: a hybrid statistical–ML framework for sleep health and cognitive performance
 
@@ -80,7 +80,7 @@ Also: <a href="https://github.com/hashithhh/human-activity-recognition">human-ac
 
 | Highlight | Detail |
 |---|---|
-| **Best Paper, AIRIM 2026** | First author, *Right Prediction, Wrong Reasons*. Checks the explanations of four model families against a known cardiovascular risk formula |
+| **Right Prediction, Wrong Reasons** | First author. Checks the explanations of four model families against a known cardiovascular risk formula |
 | **IEEE ETAACT 2026** | Co-author, [Interpretable Wine Quality Prediction Using Autoencoder-Based Feature Compression and Stacking Ensemble Learning](https://doi.org/10.1109/ETAACT69135.2026.11541869). Published in IEEE Xplore |
 | **IEEE ICEC 2026** | Co-author, *PostPilot: A Full-Stack AI Framework for Automated Marketing Strategy Generation and Visual Content Creation*. Accepted and presented |
 | **A prediction I got wrong** | I wrote down how [Crucible](https://github.com/hashithhh/crucible) would improve with size before training it. The result didn't match, and the write-up says so |
@@ -99,5 +99,5 @@ Also: <a href="https://github.com/hashithhh/human-activity-recognition">human-ac
   <a href="https://hashithhh.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/hashithhh">LinkedIn</a> ·
   <a href="https://leetcode.com/u/hashithhh/">LeetCode</a> ·
-  <a href="mailto:hashith_alakunta@srmap.edu.in">Email</a>
+  <a href="mailto:hashithhh@gmail.com">Email</a>
 </p>

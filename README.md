@@ -28,7 +28,7 @@ practice<br>
 
 ## Projects
 
-I built each of these alone. The names open the code.
+I designed and built these end to end. The names open the code.
 
 <table>
   <tr>
